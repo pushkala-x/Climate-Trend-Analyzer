@@ -1,0 +1,6 @@
+{
+  "name": "Climate Trend Analyzer",
+  "description": "An advanced data science dashboard for analyzing historical climate trends, detecting anomalies, and forecasting environmental patterns.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
